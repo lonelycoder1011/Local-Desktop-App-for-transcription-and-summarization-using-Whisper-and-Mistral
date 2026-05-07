@@ -1,0 +1,35 @@
+# GUI Framework
+PySide6>=6.5.0
+
+# HuggingFace Integration
+huggingface_hub>=0.17.0
+hf_xet>=0.1.0
+
+# System Monitoring and Performance
+psutil>=5.9.0
+
+# Audio Processing (if needed)
+sounddevice>=0.4.6
+numpy>=1.21.0
+
+# Document Processing
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+Pillow>=9.0.0
+
+# OCR Support
+pytesseract>=0.3.10
+
+# Data Processing
+pandas>=1.5.0
+
+# Logging and Configuration
+PyYAML>=6.0
+
+# Testing Dependencies
+flake8>=5.0.0
+radon>=5.1.0
+
+# Optional: Machine Learning
+torch>=2.0.0
+transformers>=4.21.0

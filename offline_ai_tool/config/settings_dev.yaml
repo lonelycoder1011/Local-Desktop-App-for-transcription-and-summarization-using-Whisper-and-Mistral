@@ -1,0 +1,77 @@
+# Development Environment Configuration
+environment: dev
+
+ui:
+  theme: light
+  window_width: 1400
+  window_height: 900
+  window_maximized: false
+  font_family: "Consolas"
+  font_size: 11
+  language: en
+  show_tooltips: true
+  auto_save: true
+  recent_files_count: 15
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  chunk_size: 1024
+  audio_format: wav
+  noise_reduction: true
+  volume_normalization: true
+  silence_threshold: 0.01
+  silence_duration: 1.0
+  real_time_processing: true
+  buffer_size: 8192  # Larger buffer for development
+
+document:
+  supported_formats:
+    - ".pdf"
+    - ".docx"
+    - ".doc"
+    - ".txt"
+    - ".rtf"
+    - ".png"
+    - ".jpg"
+    - ".jpeg"
+    - ".gif"
+    - ".bmp"
+    - ".tiff"
+  ocr_language: eng
+  ocr_confidence_threshold: 0.5  # Lower threshold for testing
+  max_file_size_mb: 200  # Higher limit for development
+  extract_images: true
+  preserve_formatting: true
+  auto_categorize: true
+  summary_length: 300  # Longer summaries for development
+  keyword_count: 15
+
+vector_store:
+  index_type: HNSW
+  embedding_dimension: 384
+  similarity_metric: cosine
+  search_k: 10  # More results for development
+  max_results: 200
+  cache_size: 2000  # Larger cache for development
+  index_update_batch_size: 50
+  similarity_threshold: 0.6  # Lower threshold for more results
+
+performance:
+  max_workers: 6  # More workers for development machine
+  memory_limit_gb: 8.0  # Higher memory limit
+  gpu_enabled: true  # Enable GPU if available
+  batch_size: 16  # Smaller batches for debugging
+  cache_enabled: true
+  cache_size_mb: 1024  # Larger cache
+  temp_cleanup_interval: 1800  # Clean up more frequently
+  log_level: DEBUG  # Verbose logging for development
+
+paths:
+  project_root: ""  # Will be auto-detected
+  models_dir: ""    # Will be set relative to project_root
+  data_dir: ""      # Will be set relative to project_root
+  temp_dir: ""      # Will be set relative to project_root
+  logs_dir: ""      # Will be set relative to project_root
+  config_dir: ""    # Will be set relative to project_root
+  cache_dir: ""     # Will be set relative to project_root

@@ -1,0 +1,111 @@
+{
+  "total_tests": 18,
+  "passed_tests": 18,
+  "success_rate": 1.0,
+  "results": {
+    "speech_to_text": {
+      "basic_transcription": {
+        "status": "OK",
+        "text": "you",
+        "processing_time": 35.21483063697815,
+        "confidence": 0.0
+      },
+      "noise_handling": {
+        "status": "OK",
+        "text": "you",
+        "noise_level": 0.15
+      },
+      "accent_handling": {
+        "status": "OK",
+        "text": "you"
+      },
+      "batch_processing": {
+        "status": "OK",
+        "files_processed": 2,
+        "expected_files": 2
+      },
+      "realtime_processing": {
+        "status": "OK",
+        "can_start": true,
+        "can_stop": true
+      }
+    },
+    "document_processing": {
+      "text_processing": {
+        "status": "OK",
+        "text_length": 1139,
+        "metadata_available": true
+      },
+      "pdf_processing": {
+        "status": "OK",
+        "text_length": 1139
+      },
+      "docx_processing": {
+        "status": "OK",
+        "text_length": 446
+      },
+      "ocr_processing": {
+        "status": "OK",
+        "text_length": 58,
+        "text_extracted": "This is a test document for OCR processing with Tesseract."
+      },
+      "text_analysis": {
+        "status": "OK",
+        "word_count": 140,
+        "has_summary": true,
+        "has_keywords": true,
+        "language": "LanguageDetectionResult(language='en', confidence=0.5514630493255258, detected_languages=[('en', 0.5514630493255258), ('es', 0.23756429058806175), ('fr', 0.21097266008641227)])"
+      },
+      "keyword_extraction": {
+        "status": "OK",
+        "keyword_count": 10,
+        "keywords": [
+          "processing",
+          "document",
+          "analysis",
+          "text",
+          "test"
+        ]
+      },
+      "batch_document_processing": {
+        "status": "OK",
+        "processed_count": 2,
+        "total_count": 2
+      }
+    },
+    "advanced_features": {
+      "document_classification": {
+        "status": "OK",
+        "has_categories": true,
+        "has_confidence": true
+      },
+      "search_system": {
+        "status": "OK",
+        "semantic_search": true,
+        "keyword_search": true,
+        "hybrid_search": true
+      },
+      "vector_store": {
+        "status": "OK",
+        "can_store": true,
+        "can_search": true
+      }
+    },
+    "offline_functionality": {
+      "whisper_offline": {
+        "status": "OK",
+        "local_model_exists": true,
+        "model_path": "D:\\Offline AI Tool for Dictation and Document Processing\\offline_ai_tool\\models\\whisper"
+      },
+      "text_processing_offline": {
+        "status": "OK",
+        "can_analyze": true,
+        "has_fallback_methods": true
+      },
+      "document_processing_offline": {
+        "status": "OK",
+        "can_process": true
+      }
+    }
+  }
+}

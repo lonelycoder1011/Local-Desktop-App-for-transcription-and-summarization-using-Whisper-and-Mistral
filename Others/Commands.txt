@@ -1,0 +1,11 @@
+# Main application
+python run_app.py
+
+# Test the pipeline
+python test_full_pipeline.py
+
+# Test Whisper specifically  
+python test_whisper_standalone.py
+
+# Simple launcher
+python run_simple.py

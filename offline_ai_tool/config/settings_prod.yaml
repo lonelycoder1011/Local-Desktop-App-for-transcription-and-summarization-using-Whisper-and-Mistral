@@ -1,0 +1,77 @@
+# Production Environment Configuration
+environment: prod
+
+ui:
+  theme: light
+  window_width: 1200
+  window_height: 800
+  window_maximized: false
+  font_family: "Arial"
+  font_size: 10
+  language: en
+  show_tooltips: true
+  auto_save: true
+  recent_files_count: 10
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  chunk_size: 1024
+  audio_format: wav
+  noise_reduction: true
+  volume_normalization: true
+  silence_threshold: 0.01
+  silence_duration: 1.0
+  real_time_processing: true
+  buffer_size: 4096
+
+document:
+  supported_formats:
+    - ".pdf"
+    - ".docx"
+    - ".doc"
+    - ".txt"
+    - ".rtf"
+    - ".png"
+    - ".jpg"
+    - ".jpeg"
+    - ".gif"
+    - ".bmp"
+    - ".tiff"
+  ocr_language: eng
+  ocr_confidence_threshold: 0.6
+  max_file_size_mb: 100
+  extract_images: true
+  preserve_formatting: true
+  auto_categorize: true
+  summary_length: 200
+  keyword_count: 10
+
+vector_store:
+  index_type: HNSW
+  embedding_dimension: 384
+  similarity_metric: cosine
+  search_k: 5
+  max_results: 100
+  cache_size: 1000
+  index_update_batch_size: 100
+  similarity_threshold: 0.7
+
+performance:
+  max_workers: 4
+  memory_limit_gb: 4.0
+  gpu_enabled: false  # Conservative default for production
+  batch_size: 32
+  cache_enabled: true
+  cache_size_mb: 512
+  temp_cleanup_interval: 3600
+  log_level: INFO  # Standard logging for production
+
+paths:
+  project_root: ""  # Will be auto-detected
+  models_dir: ""    # Will be set relative to project_root
+  data_dir: ""      # Will be set relative to project_root
+  temp_dir: ""      # Will be set relative to project_root
+  logs_dir: ""      # Will be set relative to project_root
+  config_dir: ""    # Will be set relative to project_root
+  cache_dir: ""     # Will be set relative to project_root

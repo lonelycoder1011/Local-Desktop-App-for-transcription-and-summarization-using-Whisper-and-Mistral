@@ -1,0 +1,91 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging/build output
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs and runtime state
+*.log
+logs/
+crash_recovery.json
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+
+# Local caches, generated embeddings, and processed data
+cache/
+offline_ai_tool/data/embeddings/
+offline_ai_tool/data/processed/
+
+# AI model downloads and large model artifacts
+models/
+offline_ai_tool/models/*
+!offline_ai_tool/models/README.md
+*.bin
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pkl
+
+# Audio, video, and generated media inputs/outputs
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.avi
+
+# Office temp files and local scratch documents
+~$*
+Others/*.docx
+Others/*.xlsx
+Others/*.pptx
+Others/*.pdf
+Others/*.log
+Others/*.db
+Others/*report*.json
+Others/report_now.txt
+*.tmp
+*.temp
+*.bak
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo

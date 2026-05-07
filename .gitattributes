@@ -1,0 +1,31 @@
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.wav binary
+*.mp3 binary
+*.m4a binary
+*.flac binary
+*.mp4 binary
+*.mov binary
+*.bin binary
+*.gguf binary
+*.onnx binary
+*.pt binary
+*.pth binary
+*.safetensors binary
+*.pkl binary

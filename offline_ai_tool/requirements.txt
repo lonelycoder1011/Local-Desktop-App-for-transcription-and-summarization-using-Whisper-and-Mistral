@@ -1,0 +1,66 @@
+# Core AI/ML Dependencies
+openai-whisper>=20231117
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+torch>=2.0.0
+transformers>=4.30.0
+
+# Document Processing
+PyMuPDF>=1.23.0
+python-docx>=0.8.11
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Data Processing and Analysis
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+chardet>=5.0.0
+nltk>=3.8.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+pyaudio>=0.2.11
+
+# GUI Framework (tkinter is built-in, but we may need additional GUI libraries)
+# tkinter - built-in with Python
+
+# HTTP and API clients (for Ollama integration)
+requests>=2.31.0
+httpx>=0.24.0
+
+# Configuration and Environment
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+toml>=0.10.2
+
+# Logging and Monitoring
+loguru>=0.7.0
+
+# File and Path Utilities
+pathlib2>=2.3.7; python_version < '3.4'
+watchdog>=3.0.0
+
+# Development and Testing Dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+pre-commit>=3.3.0
+
+# Optional GPU Support (uncomment if needed)
+# torch[cuda]>=2.0.0
+# faiss-gpu>=1.7.4
+
+# Platform-specific dependencies
+# Windows-specific
+pywin32>=306; sys_platform == "win32"
+
+# macOS-specific  
+# pyobjc>=9.0; sys_platform == "darwin"
+
+# Linux-specific
+# python3-tk; sys_platform == "linux"
