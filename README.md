@@ -11,7 +11,8 @@ cd offline_ai_tool
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-python -m src.gui.main_window
+
+Note: Install Tesseract OCR, Ollama, pulls whisper and mistral weights, connect the app with ollama so that the whisper and mistral can be used by the app. You can contact me in case of any issue.
 ```
 
 ## Repository Notes
