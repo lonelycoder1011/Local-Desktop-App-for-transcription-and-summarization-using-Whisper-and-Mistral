@@ -1,0 +1,1 @@
+# Local-Desktop-App-for-transcription-and-summarization-using-Whisper-and-Mistral
